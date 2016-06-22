@@ -7,5 +7,5 @@
 | #define MYINT int | alias MYINT = int; |
 
 ##### Tools
-https://dlang.org/htod.html
-http://www.dsource.org/projects/bcd
+- https://dlang.org/htod.html
+- http://www.dsource.org/projects/bcd
