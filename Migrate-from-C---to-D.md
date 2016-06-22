@@ -5,3 +5,6 @@
 | size_t            | ulong              |
 | int32_t           | int                |
 | #define MYINT int | alias MYINT = int; |
+
+##### Tools
+https://dlang.org/htod.html
