@@ -8,3 +8,4 @@
 
 ##### Tools
 https://dlang.org/htod.html
+http://www.dsource.org/projects/bcd
