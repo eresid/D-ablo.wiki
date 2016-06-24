@@ -5,6 +5,8 @@
 | size_t            | ulong              |
 | int32_t           | int                |
 | #define MYINT int | alias MYINT = int; |
+| myObj == null     | myObj is null      |
+| myObj != null     | myObj !is null     |
 
 ##### Tools
 - https://dlang.org/htod.html
