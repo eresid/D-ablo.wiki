@@ -1,12 +1,12 @@
 #####Types
 
-| C++               | D                  |
-|-------------------|--------------------|
-| size_t            | ulong              |
-| int32_t           | int                |
-| #define MYINT int | alias MYINT = int; |
-| myObj == null     | myObj is null      |
-| myObj != null     | myObj !is null     |
+| C++               | D                           |
+|-------------------|-----------------------------|
+| size_t            | uint (32bit), ulong (64bit) |
+| int32_t           | int                         |
+| #define MYINT int | alias MYINT = int;          |
+| myObj == null     | myObj is null               |
+| myObj != null     | myObj !is null              |
 
 ##### Tools
 - https://dlang.org/htod.html
