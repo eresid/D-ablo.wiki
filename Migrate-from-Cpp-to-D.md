@@ -7,6 +7,7 @@
 | #define MYINT int | alias MYINT = int;          |
 | myObj == null     | myObj is null               |
 | myObj != null     | myObj !is null              |
+| (int) 4.25        | cast(int) 4.25              |
 
 ##### Tools
 - https://dlang.org/htod.html
