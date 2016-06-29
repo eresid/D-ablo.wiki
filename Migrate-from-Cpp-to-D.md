@@ -2,7 +2,7 @@
 
 | C++               | D                           | Description              |
 |-------------------|-----------------------------|--------------------------|
-| size_t            | uint (32bit), ulong (64bit) |                          |
+| size_t            | uint (32bit), ulong (64bit) | ulong for 64bit          |
 | int32_t           | int                         |                          |
 | #define MYINT int | alias MYINT = int;          |                          |
 | myObj == null     | myObj is null               |                          |
