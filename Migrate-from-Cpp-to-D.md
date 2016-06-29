@@ -8,7 +8,6 @@
 | myObj == null     | myObj is null               |                          |
 | myObj != null     | myObj !is null              |                          |
 | (int) 4.25        | cast(int) 4.25              |                          |
-| std::string::npos | uint.max                    | Maximum value for size_t |
 
 ##### Tools
 - https://dlang.org/htod.html
