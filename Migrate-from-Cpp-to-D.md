@@ -8,6 +8,7 @@
 | myObj == null     | myObj is null               |                          |
 | myObj != null     | myObj !is null              |                          |
 | (int) 4.25        | cast(int) 4.25              |                          |
+| delete someObj;   | destroy(someObj);           |                          |
 
 ##### Tools
 - https://dlang.org/htod.html
